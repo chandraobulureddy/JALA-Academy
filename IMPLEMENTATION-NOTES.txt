@@ -1,0 +1,24 @@
+JALA Academy React update
+
+What changed:
+- Preserved existing Login, Home, Sidebar, menu data and project dependencies.
+- Replaced the generic More page with functional examples for all 11 existing More menu entries.
+- Multiple Tabs contains the three descriptions supplied in the conversation.
+- Menu includes single and nested menu demonstrations.
+- Autocomplete supports single selection and multiple selected chips.
+- Collapsible Content supports single-open and multiple-open modes.
+- Images supports local image preview and deletion (no server upload).
+- Slider updates its selected value.
+- Tooltips appear on hover/focus.
+- Popups includes modal examples and browser Alert, Confirm and Prompt dialogs.
+- Links contains external reference links.
+- CSS Properties demonstrates labels, buttons, alerts and an interactive progress bar.
+- iFrames allows entering a URL; some websites block iframe embedding.
+
+To run:
+1. Extract this ZIP.
+2. Open the extracted folder in VS Code.
+3. Run: npm install
+4. Run: npm run dev
+
+Demo login remains the same as in the original project. This is still a frontend-only demo; it does not add backend authentication or server-side image storage.
