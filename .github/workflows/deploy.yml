@@ -19,6 +19,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -28,9 +29,11 @@ jobs:
         with:
           node-version: 20
           cache: npm
-      
+
       - name: Install dependencies
-        run: npm install --include=optional --no-package-lock
+        run: |
+          npm install --include=optional --no-package-lock
+          npm install --no-save --package-lock=false @rollup/rollup-linux-x64-gnu@4.71.1
 
       - name: Build project
         run: npm run build
@@ -44,8 +47,10 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
+
     runs-on: ubuntu-latest
     needs: build
+
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
